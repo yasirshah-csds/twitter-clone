@@ -1,0 +1,2 @@
+USE chirp;
+ALTER TABLE posts ADD COLUMN IF NOT EXISTS image_path VARCHAR(100) NULL;
