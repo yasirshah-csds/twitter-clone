@@ -1,4 +1,16 @@
-# Chirp for XAMPP
+# Twitter Clone
+
+## Java MVC version
+
+The [Java project](java/) uses a servlet to handle requests, JSP views to render pages, and JDBC data access objects to query MySQL. The home feed shows posts from you and people you follow.
+
+1. Import `java/sql/schema.sql` into MySQL. This version uses a separate `twitter_clone` database.
+2. Configure `TWITTER_DB_USER` and `TWITTER_DB_PASSWORD` for Tomcat. Set `TWITTER_DB_URL` if MySQL runs elsewhere.
+3. From `java/`, run `mvn package` with JDK 11 or newer. Deploy `target/TwitterClone.war` to Tomcat 9 and open http://localhost:8080/TwitterClone/.
+
+Use test accounts only. This historical version uses unsalted SHA-256 for passwords.
+
+## Chirp for XAMPP
 
 Plain PHP social app backed by MariaDB/MySQL. No Java, Tomcat, Maven or Docker required.
 
@@ -29,3 +41,4 @@ Register, login, logout, edit or delete your account. Create, read, edit and del
 - `database/schema.sql` creates the database tables.
 
 SQL inputs use prepared statements. Forms use CSRF tokens, passwords use PHP password hashing, and displayed content is escaped. This is a local learning app. Add HTTPS, rate limiting, a restricted database account and production configuration before public deployment. Account deletion cascades to related content.
+
