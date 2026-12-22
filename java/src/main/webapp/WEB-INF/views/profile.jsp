@@ -12,7 +12,7 @@
         </c:when>
         <c:otherwise><title>Profile / TwitterClone</title></c:otherwise>
     </c:choose>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css?v=2">
 </head>
 <body>
 

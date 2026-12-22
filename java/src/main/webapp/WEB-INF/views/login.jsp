@@ -6,16 +6,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TwitterClone</title>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css?v=2">
 </head>
 <body class="auth-page">
 
 <div class="auth-hero">
-    <svg viewBox="0 0 24 24" width="72" height="72" fill="white">
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-    </svg>
-    <h1>Happening now</h1>
-    <p>Join TwitterClone today.</p>
+    <img src="${pageContext.request.contextPath}/bird.svg" width="50" height="42" alt=""><h1>Twitter Clone</h1>
 </div>
 
 <div class="auth-card">
@@ -34,7 +30,7 @@
     <div id="tab-login" class="auth-form-wrap"
          style="<c:choose><c:when test="${activeTab eq 'register'}">display:none</c:when><c:otherwise>display:block</c:otherwise></c:choose>">
 
-        <h2>Sign in to TwitterClone</h2>
+        <h2>Welcome back!</h2>
 
         <c:if test="${not empty loginError}">
             <div class="alert alert-error">${loginError}</div>
@@ -46,12 +42,14 @@
         <form method="post" action="${pageContext.request.contextPath}/" novalidate>
             <input type="hidden" name="action" value="login">
             <div class="field">
-                <input type="text" name="identifier" class="form-input"
-                       placeholder="Username or email address" required autofocus>
+                <label for="identifier">Username or email</label>
+                <input id="identifier" type="text" name="identifier" class="form-input"
+                        required autofocus>
             </div>
             <div class="field">
-                <input type="password" name="password" class="form-input"
-                       placeholder="Password" required>
+                <label for="password">Password</label>
+                <input id="password" type="password" name="password" class="form-input"
+                        required>
             </div>
             <button type="submit" class="btn btn-primary btn-block">Sign in</button>
         </form>

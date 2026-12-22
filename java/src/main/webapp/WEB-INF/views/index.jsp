@@ -7,7 +7,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home / TwitterClone</title>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/style.css?v=2">
 </head>
 <body>
 
@@ -17,7 +17,7 @@
     <main class="feed-col">
 
         <div class="section-header">
-            <h2>Home</h2>
+            <h2>Home Timeline</h2>
         </div>
 
         <!-- ── Compose box ─────────────────────────────────────── -->
@@ -36,7 +36,7 @@
                               oninput="updateCounter(this)"></textarea>
                     <div class="compose-footer">
                         <div class="compose-tools">
-                            <label class="icon-btn" title="Add image">
+                            <label class="icon-btn" title="Add image"> Add photo
                                 <svg viewBox="0 0 24 24" width="20" height="20" fill="#1d9bf0">
                                     <path d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v9.086l3-3 3 3 5-5 3 3V5.5c0-.276-.224-.5-.5-.5h-13zM19 15.414l-3-3-5 5-3-3-3 3V18.5c0 .276.224.5.5.5h13c.276 0 .5-.224.5-.5v-3.086z"/>
                                 </svg>
@@ -47,7 +47,7 @@
                         </div>
                         <div class="compose-submit">
                             <span id="charCounter" class="char-counter">280</span>
-                            <button type="submit" class="btn btn-primary">Post</button>
+                            <button type="submit" class="btn btn-primary">Tweet</button>
                         </div>
                     </div>
                 </form>
